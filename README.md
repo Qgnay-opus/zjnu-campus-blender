@@ -1,8 +1,10 @@
 # 漫游浙师 · 浙江师范大学校园模型
 
+**[在线浏览校园图册](https://qgnay-opus.github.io/zjnu-campus-blender/)**　·　[逐楼对照](https://qgnay-opus.github.io/zjnu-campus-blender/tour/)　·　[校道与街口](https://qgnay-opus.github.io/zjnu-campus-blender/streets/)
+
 **[下载 Blender 工程（1.63 GB）](https://github.com/Qgnay-opus/zjnu-campus-blender/raw/refs/heads/main/campus_refined.blend)**　·　**[下载单文件图册（14.8 MB）](https://github.com/Qgnay-opus/zjnu-campus-blender/raw/refs/heads/main/index.html)**　·　[看 18 张精选图](images/)　·　[浏览对照页](#浏览对照页)
 
-[![从南门上空望向中轴、孔子像广场和图文信息中心](images/axis.jpg)](images/axis.jpg)
+[![从南门上空望向中轴、孔子像广场和图文信息中心](images/axis.jpg)](https://qgnay-opus.github.io/zjnu-campus-blender/)
 
 从南门进入金华校区，沿广场向北走到图文信息中心。进馆先过闸，右前方的主楼梯通往二楼回廊，再往西可以上三楼。
 
@@ -10,7 +12,9 @@
 
 ## 校园图册
 
-将 [index.html](index.html) 下载到本地，用浏览器打开。18 张精选图和 8 组同机位对照都嵌在文件里，离线可看。用左右方向键或在手机上滑动翻页，点击图片右下角可以放大、保存原图。
+[打开在线图册](https://qgnay-opus.github.io/zjnu-campus-blender/)，用左右方向键或在手机上滑动翻页。点击图片右下角可以放大、保存原图。
+
+离线浏览时，将 [index.html](index.html) 保存到本地，用浏览器打开。18 张精选图和 8 组同机位对照都嵌在文件里。
 
 如果浏览器直接显示 HTML 源码，请在上方的「下载单文件图册」链接上右键选择「链接另存为」，保留 `.html` 后缀。
 
@@ -24,7 +28,9 @@
 
 ## 浏览对照页
 
-[下载仓库 ZIP](https://github.com/Qgnay-opus/zjnu-campus-blender/archive/refs/heads/main.zip) 并解压，保留目录结构，双击以下文件。GitHub 的文件页只显示文件内容，交互功能在本地浏览器中运行。
+在线打开 [从入口到楼内](https://qgnay-opus.github.io/zjnu-campus-blender/tour/) 或 [校道与街口](https://qgnay-opus.github.io/zjnu-campus-blender/streets/)，无需下载工程。
+
+如需离线浏览，[下载仓库 ZIP](https://github.com/Qgnay-opus/zjnu-campus-blender/archive/refs/heads/main.zip) 并解压，保留目录结构，双击以下文件。
 
 | 本地入口 | 可以查看的内容 |
 | --- | --- |
