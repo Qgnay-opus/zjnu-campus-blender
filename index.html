@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6ef">
+<title>漫游浙师 · 校园模型图册</title>
+<meta name="description" content="从南门走进浙江师范大学金华校区。浏览校园鸟瞰、逐楼室内和校道，拖动分隔线对照精修前后。">
+<meta property="og:title" content="漫游浙师 · 校园模型图册">
+<meta property="og:description" content="南门中轴、图文中心、湖畔书房与商业街，在线浏览校园模型和精修前后对照。">
+<meta property="og:image" content="https://qgnay-opus.github.io/zjnu-campus-blender/images/axis.jpg">
+<link rel="preload" as="image" href="previews/axis.webp" fetchpriority="high">
+<style>
+:root{--paper:#f7f6ef;--green:#153f37;--ink:#18372f;--muted:#587065;--line:#d3d8cb;--clay:#ab4a26;--serif:"Songti SC","STSong","Noto Serif SC",SimSun,serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.7 "PingFang SC","Microsoft YaHei",sans-serif}
+a,button,input{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+a{text-decoration:none}button{background:none;border:0;padding:0;cursor:pointer}
+button,a{touch-action:manipulation}
+img,svg{display:block}svg{flex-shrink:0}button:focus-visible,a:focus-visible{outline:3px solid #de7944;outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{max-width:1560px;width:91%;margin:auto}
+header,footer,.brand,.tools,.button,.caption,.heading,.steer,.menu,.tabs,.no,.zoomnav,.row{display:flex;align-items:center}
+header,footer,.heading,.steer,.menu,.zoomnav,.row{justify-content:space-between}
+header{padding:23px 0 22px;border-bottom:1px solid var(--line)}
+.brand{gap:14px}.brand b{font:700 27px/1.2 var(--serif);letter-spacing:.09em}
+.brand span{font-size:14px;letter-spacing:.19em;padding-left:17px;border-left:1px solid #b9c5ba;color:var(--muted)}
+.tools{gap:25px}.button{gap:9px;font-size:14px;justify-content:center;font-weight:500}
+.primary{background:var(--green);color:#fff;border-radius:5px;padding:10px 18px}
+.primary:hover{background:#25584c}.plain:hover{color:var(--clay)}
+section#stage{display:grid;grid-template-columns:72fr 28fr;margin:28px 0 32px;background:#eeeee4}
+.view{position:relative;isolation:isolate;overflow:hidden;width:100%;aspect-ratio:5/3;min-height:100%;background:#d2dbd1;touch-action:pan-y}
+.view img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;pointer-events:none}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#clip{position:absolute;inset:0;--split:48%}
+#slider{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+#clip i{display:flex;position:absolute;inset:0 auto 0 var(--split);width:2px;transform:translateX(-50%);align-items:center;justify-content:center;pointer-events:none;background:white;box-shadow:0 0 8px #0004}
+#clip i svg{color:var(--green);background:white;border-radius:50%;padding:10px;box-shadow:0 1px 8px #16332755}
+#clip:focus-within i svg{outline:3px solid var(--clay)}
+#clip span{position:absolute;top:16px;font-size:13px;letter-spacing:.05em;padding:4px 12px;border-radius:3px;background:#0e2421df;color:white;pointer-events:none}
+#clip span:first-of-type{left:16px}#clip span:last-of-type{right:16px;background:#165541ec}
+#enlarge{position:absolute;bottom:15px;right:15px;color:white;background:#112d27b8;border:1px solid #ffffff80;padding:11px;border-radius:50%}
+#enlarge:hover{background:#153f37}
+.caption{flex-direction:column;align-items:stretch;padding:clamp(22px,2.7vw,46px);position:relative;justify-content:space-between;gap:22px}
+.heading{color:var(--muted);font-size:12px;letter-spacing:.13em}
+.no{gap:10px;color:var(--clay);font-size:13px;font-weight:600;letter-spacing:.18em}
+.no:before{content:"";height:1px;width:25px;background:currentColor}
+.heading .date,.page,.num{font-family:Georgia,"Times New Roman",serif;font-variant-numeric:tabular-nums}
+h1,h2,p{margin:0}
+h1{font:700 clamp(26px,2.75vw,49px)/1.35 var(--serif);letter-spacing:.04em;text-wrap:balance}
+.desc{margin:16px 0 0;color:#435d52;font-size:clamp(14px,1.08vw,17px);line-height:1.95;text-align:justify}
+#compare{color:var(--green);margin-top:21px;padding:7px 13px;border-radius:3px;border:1px solid #9baea4;font-size:13px}
+#compare:hover,#compare[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+.steer{border-top:1px solid #c7d0c3;padding-top:20px}
+.page{display:flex;align-items:baseline;letter-spacing:.04em;color:var(--muted);font-size:17px;line-height:1}
+.page b{font-weight:400;font-size:36px;color:var(--green)}
+.page em{font-size:19px;margin:0 9px;color:#96a69b}
+.controls{display:flex;gap:11px}
+.round{width:42px;aspect-ratio:1;display:grid;place-items:center;border:1px solid #849c8e;border-radius:50%}
+.round:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.menu{gap:18px;margin-bottom:20px;flex-wrap:wrap}
+h2{font:700 22px/1.3 var(--serif);letter-spacing:.09em}
+.tabs{gap:26px}
+.tabs button{font-size:14px;position:relative;color:var(--muted);padding:4px 1px}
+.tabs button:hover,.tabs [aria-pressed=true]{color:var(--green)}
+.tabs [aria-pressed=true]{font-weight:bold}
+.tabs [aria-pressed=true]:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--clay)}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 17px}
+.tile{text-align:left;position:relative;display:block}
+.tile img{aspect-ratio:5/3;object-fit:cover;width:100%}
+.tile[aria-current=true] img{outline:2px solid var(--green);outline-offset:3px}
+.tile[aria-current=true] .name{font-weight:600}
+.tile:hover img{filter:brightness(1.07)}
+.tile .row{justify-content:flex-start;gap:9px;margin-top:9px;text-align:left;font-size:14px}
+.num{color:var(--clay);font-size:13px}
+.tile .row svg{color:var(--muted);margin-left:auto}
+footer{border-top:1px solid var(--line);margin:36px 0 25px;padding:21px 0;gap:20px;font-size:13px;color:var(--muted)}
+footer b{font-size:14px;color:var(--green);display:block;margin-bottom:3px}footer p{max-width:67em}
+footer a{white-space:nowrap;border-bottom:1px solid #9aab9d}
+dialog{border:0;max-width:none;max-height:none;background:#0b1c18;color:white;padding:0;margin:0;width:100%;height:100%;height:100dvh}
+dialog::backdrop{background:#0b1c18}
+body:has(dialog[open]){overflow:hidden}
+dialog[open]{display:grid;grid-template-rows:auto 1fr auto}
+.zoomnav{padding:15px 3%;gap:12px}.zoomnav .button{padding:5px}
+.zoomnav .button:hover{color:#dce9c6}
+#pan{width:100%;min-height:0;overflow:auto;display:grid;place-items:center}
+#large{width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;cursor:zoom-in}
+#pan.full{display:block}
+.full #large{width:auto;height:auto;max-height:none;max-width:none;cursor:zoom-out;margin:auto}
+@media(max-width:1170px){
+ section#stage{grid-template-columns:68fr 32fr}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .caption{gap:14px;padding:22px}.steer{padding-top:14px}.desc{margin-top:12px;line-height:1.75}
+ .round{width:38px}#compare{margin-top:14px}
+}
+@media(max-width:900px){
+ header{padding:17px 0}.tools{gap:16px}.brand{gap:10px}.brand b{font-size:23px}.brand span{font-size:12px;padding-left:12px}
+ section#stage{display:block;margin:21px 0 22px}
+ .view{min-height:auto}
+ .caption{display:grid;grid-template-columns:1fr auto;gap:12px 24px;padding:24px}
+ .heading{justify-content:flex-start;gap:16px;align-self:center}.copy{grid-row:2;grid-column:1/-1}
+ .steer{grid-column:2;grid-row:1;padding:0;border:0;gap:22px}
+ .page b{font-size:26px}.page{font-size:15px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}footer{align-items:flex-start;flex-direction:column;gap:12px}
+}
+@media(max-width:620px){
+ .wrap{width:92%}.brand svg{width:34px;height:30px}.brand b{letter-spacing:.045em}.brand span,.tools .plain{display:none}
+ header{padding:14px 0}.primary{padding:8px 13px;font-size:13px}
+ section#stage{margin-top:16px}.caption{padding:13px 16px 18px;gap:9px 5px}
+ .date{display:none}.desc{margin-top:7px;font-size:14px;line-height:1.75}
+ .steer{gap:15px}.round{width:36px}.controls{gap:9px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 13px}
+ .menu{gap:13px;margin:0 0 19px}.menu h2{font-size:20px}.tabs{gap:16px}.tabs button{font-size:13px}
+ .tile .row{font-size:13px;gap:6px}.tile .num{font-size:12px}
+ #enlarge{padding:8px;right:10px;bottom:10px}.zoomnav{font-size:13px}
+ #clip span{top:10px;padding:2px 7px;font-size:12px}
+ footer{margin-top:24px;font-size:12px}
+}
+@media(max-width:400px){.tabs{width:100%;justify-content:space-between}.menu{gap:7px}}
+.online{font-size:14px;font-weight:600;white-space:nowrap}.online:hover{color:var(--clay)}
+@media(max-width:790px){.brand span,.tools .plain{display:none}}
+@media(max-width:590px){header{flex-wrap:wrap;row-gap:10px;padding-bottom:9px}.tools{display:contents}.tools .online{order:1;width:calc(50% - 1px);text-align:center;line-height:1.4;padding:5px 0}.online+.online{border-left:1px solid var(--line)}section#stage{margin-top:12px}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none"><defs>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="get" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+ <symbol id="pair" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6M9 12H6m12 0h-3"/></symbol>
+</defs></svg>
+<div class="wrap">
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 54 42" width="49" height="39" fill="none" aria-hidden="true">
+   <circle cx="37" cy="10" r="8" fill="#bd5732"/>
+   <path d="M2 36h50M4 32h46M6 30l3-16h8v16M13 13l1-4h26l1 4M19 15h16M21 19h12M22 21v9m10-9v9M37 30V14h8l3 16M10 26h4m26 0h4" stroke="#153f37" stroke-width="2.6" stroke-linejoin="round"/>
+  </svg>
+  <b>漫游浙师</b><span>校园模型图册</span>
+ </div>
+ <div class="tools"><a class="online" href="tour/">逐楼对照</a><a class="online" href="streets/">校道对照</a>
+  <a class="button plain" href="https://github.com/Qgnay-opus/zjnu-campus-blender" target="_blank" rel="noopener">GitHub ↗</a>
+  <a class="button primary" href="https://github.com/Qgnay-opus/zjnu-campus-blender/raw/refs/heads/main/campus_refined.blend" title="campus_refined.blend · 约 1.63 GB">
+   <svg width="17" height="17" stroke="currentColor" fill="none" stroke-width="1.7"><use href="#get"/></svg>下载模型
+  </a>
+ </div>
+</header>
+<main>
+ <section id="stage" aria-label="校园模型精选视角">
+  <div class="view" id="view">
+   <img id="now" alt="" draggable="false">
+   <div id="clip" hidden>
+    <img alt="" id="before">
+    <span>精修前</span><span>精修后</span>
+    <i><svg viewBox="0 0 24 24" width="41" height="41" stroke="currentColor" fill="none" stroke-width="2"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></svg></i>
+    <input type="range" id="slider" min="0" max="100" value="48" aria-label="精修前画面占比">
+   </div>
+   <button id="enlarge" title="放大精修图" aria-label="放大精修图">
+    <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+   </button>
+  </div>
+  <div class="caption">
+   <div class="heading"><span class="no" id="category"></span><span class="date">2026.12.28</span></div>
+   <div class="copy">
+    <div aria-live="polite" aria-atomic="true">
+     <h1 id="title"></h1><p class="desc" id="desc"></p>
+    </div>
+    <button id="compare" class="button" aria-pressed="false" aria-controls="clip" hidden>
+     <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7"><use href="#pair"/></svg><span>对照精修前后</span>
+    </button>
+   </div>
+   <div class="steer">
+    <div class="page"><b id="number"></b><em>/</em><span id="total"></span></div>
+    <div class="controls">
+     <button class="round" data-step="-1" aria-label="上一张" title="上一张（←）"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><use href="#back"/></svg></button>
+     <button class="round" data-step="1" aria-label="下一张" title="下一张（→）"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><use href="#next"/></svg></button>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section aria-labelledby="catalogue">
+  <div class="menu">
+   <h2 id="catalogue">取景目录</h2>
+   <nav id="tabs" class="tabs" aria-label="按取景类型筛选"></nav>
+  </div>
+  <div id="grid" class="grid"></div>
+ </section>
+</main>
+<footer>
+ <div><b>浙江师范大学 · 金华校区</b><p>Blender 5.2.5 LTS　模型约 1.63 GB，内嵌 160 张图片。图册展示模型渲染效果，部分室内布局和尺寸根据影像估计。</p></div>
+ <a target="_blank" rel="noopener" href="https://github.com/Qgnay-opus/zjnu-campus-blender">GitHub 仓库 ↗</a>
+</footer>
+</div>
+<dialog id="zoom" aria-labelledby="bigTitle">
+ <div class="zoomnav"><span id="bigTitle"></span><button class="button" id="close" autofocus>关闭　✕</button></div>
+ <div id="pan"><img id="large" alt=""></div>
+ <div class="zoomnav"><button class="button" data-step="-1">← 上一张</button><button id="scale" class="button">原始尺寸</button><a id="save" class="button" download>保存图片</a><button class="button" data-step="1">下一张 →</button></div>
+</dialog>
+<noscript>请开启浏览器的 JavaScript 功能查看图册。</noscript>
+<script>
+'use strict';
+const all=[{"name":"axis","cat":"鸟瞰","title":"南门中轴","body":"从南门往北看，花坛、广场和图文信息中心连成一条轴线。沿圆形广场向东走，就能到湖边。","pic":"images/axis.jpg","thumb":"previews/axis-small.webp","view":"previews/axis.webp"},{"name":"campus","cat":"鸟瞰","title":"校园全景","body":"南侧的校门面向城市道路，校内两座田径场分列东西。放大画面，可以沿着湖岸的曲线找出几条林间小路。","pic":"images/campus.jpg","thumb":"previews/campus-small.webp","view":"previews/campus.webp"},{"name":"plaza","cat":"鸟瞰","title":"孔子像广场","body":"从广场上方向北望，孔子像和图文信息中心的正门一前一后。弧形玻璃立面背后是远处的尖峰山。","pic":"images/plaza.jpg","thumb":"previews/plaza-small.webp","view":"previews/plaza.webp"},{"name":"gate","cat":"建筑","title":"南大门","body":"站在校门外看入口。穿过门楼，沿中轴向北走，两侧是教学楼，前方是广场。","pic":"images/gate.jpg","thumb":"previews/gate-small.webp","view":"previews/gate.webp"},{"name":"science","cat":"建筑","title":"科技馆","body":"从西侧看，弧形玻璃门廊向外展开。切换到精修前，可以看见这一面原来的平直窗墙。","pic":"images/science.jpg","before":"previews/science-before.webp","thumb":"previews/science-small.webp","view":"previews/science.webp"},{"name":"reading","cat":"建筑","title":"精益书房","body":"从湖面一侧看书房，两道起伏的屋脊在中间相接。透过临水一排落地窗，能看到一层的长桌。","pic":"images/reading.jpg","thumb":"previews/reading-small.webp","view":"previews/reading.webp"},{"name":"cabin","cat":"建筑","title":"湖畔小木屋","body":"正阳湖畔，木平台沿红砖外墙绕到侧面。入口的外梯和平台相接，绿色坡顶从两翼向门廊合拢。","pic":"images/cabin.jpg","thumb":"previews/cabin-small.webp","view":"previews/cabin.webp"},{"name":"admin","cat":"建筑","title":"行政中心","body":"站在南楼转角，成排的砖柱分隔出竖向窗带。模型里可以穿过门厅，沿院落走到北楼。","pic":"images/admin.jpg","thumb":"previews/admin-small.webp","view":"previews/admin.webp"},{"name":"shops","cat":"建筑","title":"商业街西排","body":"沿街的一层店铺上方是二层外廊。门店招牌参考了不同时期的照片，实际商户可能已经变动。","pic":"images/shops.jpg","thumb":"previews/shops-small.webp","view":"previews/shops.webp"},{"name":"entry","cat":"室内","title":"进馆过闸","body":"走进图文信息中心，先经过入口闸道，右前方就是主楼梯。门禁屏幕只展示外观，闸道数量和间距按模型估计。","pic":"images/entry.jpg","before":"previews/entry-before.webp","thumb":"previews/entry-small.webp","view":"previews/entry.webp"},{"name":"stairs","cat":"室内","title":"主梯与浮雕","body":"过闸后抬头看，楼梯沿着木色浮雕墙转向二层。中间留出挑空的大厅，能从一层看见楼上的回廊。","pic":"images/stairs.jpg","before":"previews/stairs-before.webp","thumb":"previews/stairs-small.webp","view":"previews/stairs.webp"},{"name":"balcony","cat":"室内","title":"二楼回望","body":"从二楼栏杆旁往下看，入口和闸道都在视野里。沿回廊向西，可以换另一部楼梯去三楼。","pic":"images/balcony.jpg","before":"previews/balcony-before.webp","thumb":"previews/balcony-small.webp","view":"previews/balcony.webp"},{"name":"auditorium","cat":"室内","title":"正阳楼报告厅","body":"站在末排望向台口，弧形顶棚和两侧墙面把视线引向舞台。座席间距和厅室尺寸按已有影像估计。","pic":"images/auditorium.jpg","thumb":"previews/auditorium-small.webp","view":"previews/auditorium.webp"},{"name":"reception","cat":"室内","title":"交流中心前厅","body":"从国际交流中心南入口看向接待台。前厅两侧的开口通往连廊，沿连廊可以进入两翼。","pic":"images/reception.jpg","thumb":"previews/reception-small.webp","view":"previews/reception.webp"},{"name":"link","cat":"校道","title":"实验楼北路","body":"汽车实验楼北侧原有两处断口，草地把小路截成了三段。沿原来的方向接通路面后，低矮的植物移到了路边。","pic":"images/link.jpg","before":"previews/link-before.webp","thumb":"previews/link-small.webp","view":"previews/link.webp"},{"name":"junction","cat":"校道","title":"图文东侧路口","body":"从上方看两个丁字路口。三个内角顺着路缘转弯，右侧横街伸进车道的缺口也补齐了。","pic":"images/junction.jpg","before":"previews/junction-before.webp","thumb":"previews/junction-small.webp","view":"previews/junction.webp"},{"name":"street","cat":"校道","title":"北商业街","body":"顺着白色虚线望向北段，弯道和直路交接的地方补了两段标线。沿街的树池和商铺仍在原位。","pic":"images/street.jpg","before":"previews/street-before.webp","thumb":"previews/street-small.webp","view":"previews/street.webp"},{"name":"grove","cat":"校道","title":"林下小径","body":"图文信息中心西侧，树下的砖路接入环路。在两种铺装之间的柏油窄带上调整坡度，保留两侧的草丘和路缘石。","pic":"images/grove.jpg","before":"previews/grove-before.webp","thumb":"previews/grove-small.webp","view":"previews/grove.webp"}];
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,'0');
+let list=all, current=0;
+function compare(on){
+ $('clip').hidden=!on;
+ $('compare').setAttribute('aria-pressed',String(on));
+ $('compare').querySelector('span').textContent=on?'收起对照':'对照精修前后';
+ if(on){
+  $('before').src=list[current].before;
+  $('before').alt='精修前的'+list[current].title;
+  $('slider').value=48;
+  $('slider').oninput();
+ }else $('before').removeAttribute('src');
+}
+$('slider').oninput=()=>$('clip').style.setProperty('--split',$('slider').value+'%');
+$('compare').onclick=()=>compare($('clip').hidden);
+function fit(full){
+ $('pan').classList.toggle('full',full);
+ $('scale').textContent=full?'适应屏幕':'原始尺寸';
+ $('pan').scrollTo(0,0);
+}
+function magnify(){
+ const im=list[current];
+ fit(false);
+ $('large').src=$('save').href=im.pic;
+ $('save').download=im.name+'.jpg';
+ $('large').alt=im.title;
+ $('bigTitle').textContent=pad(current+1)+' / '+pad(list.length)+'　'+im.title;
+}
+$('scale').onclick=$('large').onclick=()=>fit(!$('pan').classList.contains('full'));
+$('enlarge').onclick=()=>{magnify();$('zoom').showModal()};
+$('close').onclick=()=>$('zoom').close();
+function select(index){
+ current=(index+list.length)%list.length;
+ const im=list[current];
+ $('now').src=im.view;$('now').alt=im.title+' · 模型渲染';
+ $('category').textContent=im.cat;
+ $('title').textContent=im.title;
+ $('desc').textContent=im.body;
+ $('number').textContent=pad(current+1);
+ $('total').textContent=pad(list.length);
+ compare(false);
+ $('compare').hidden=!im.before;
+ [...$('grid').children].forEach((b,i)=>b.setAttribute('aria-current',String(i===current)));
+ if($('zoom').open)magnify();
+}
+function filter(cat){
+ list=cat==='全部'?all:all.filter(p=>p.cat===cat);
+ for(const b of $('tabs').children)b.setAttribute('aria-pressed',String(b.textContent===cat));
+ $('grid').replaceChildren();
+ list.forEach((im,i)=>{
+  const b=document.createElement('button');
+  b.className='tile';
+  b.innerHTML='<img alt="" loading="lazy"><span class="row"><span class="num"></span><span class="name"></span></span>';
+  b.querySelector('img').src=im.thumb;
+  b.querySelector('.num').textContent=pad(i+1);
+  b.querySelector('.name').textContent=im.title;
+  if(im.before){
+   const icon=$('compare').firstElementChild.cloneNode(true);
+   icon.setAttribute('aria-hidden','true');
+   b.querySelector('.row').append(icon);
+   b.title='可对照精修前后';
+  }
+  b.onclick=()=>{
+   select(i);
+   if($('stage').getBoundingClientRect().top<0)$('stage').scrollIntoView({block:'start'});
+  };
+  $('grid').append(b);
+ });
+ select(0);
+}
+for(const cat of ['全部',...new Set(all.map(p=>p.cat))]){
+ const b=document.createElement('button');
+ b.textContent=cat;b.onclick=()=>filter(cat);$('tabs').append(b);
+}
+document.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>select(current+Number(b.dataset.step)));
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='INPUT')return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault();select(current+(e.key==='ArrowRight'?1:-1));
+ }
+});
+let start;
+$('view').addEventListener('touchstart',e=>{start=e.touches.length===1&&$('clip').hidden?e.touches[0]:null},{passive:true});
+$('view').addEventListener('touchend',e=>{
+ if(!start)return;
+ const p=e.changedTouches[0],dx=p.clientX-start.clientX,dy=p.clientY-start.clientY;
+ if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.6)select(current+(dx>0?-1:1));
+ start=null;
+},{passive:true});
+filter('全部');
+</script>
+</body>
+</html>
