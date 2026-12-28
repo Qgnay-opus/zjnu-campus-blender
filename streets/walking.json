@@ -1,0 +1,827 @@
+{
+  "sha": "1a69b63e17ab1fc128c9d98d7061460d04e0fd76816b7e15ea904e7bb39c5c1e",
+  "revision": "c9fce3798863868755211022bc21ca43923bc239b348b98a5a3a155b28be4c4f",
+  "dt": 0.016666666666666666,
+  "radius": 0.34,
+  "height": 1.78,
+  "stepHeight": 0.32,
+  "pace": {
+    "slow": 1.6,
+    "walk": 3.6,
+    "run": 7.2
+  },
+  "totals": {
+    "routes": 158,
+    "trials": 632,
+    "completed": 632,
+    "contacts": 0,
+    "frames": 352522,
+    "distance": 12691.09683,
+    "maxStep": 0.17945,
+    "maxDrift": 0.08682,
+    "riserChecks": 2367,
+    "issues": []
+  },
+  "support": {
+    "routes": 158,
+    "edgeChecks": 45285,
+    "edgePeak": 0.178,
+    "rises": 0,
+    "metres": 9539.9146102,
+    "issues": 0,
+    "gaps": 0,
+    "missing": 0
+  },
+  "routes": [
+    {
+      "group": "汽车实验楼北侧",
+      "label": "路中",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼北侧",
+      "label": "右侧",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼北侧",
+      "label": "左侧",
+      "trials": 4
+    },
+    {
+      "group": "9 幢东侧",
+      "label": "路中",
+      "trials": 4
+    },
+    {
+      "group": "9 幢东侧",
+      "label": "右侧",
+      "trials": 4
+    },
+    {
+      "group": "9 幢东侧",
+      "label": "左侧",
+      "trials": 4
+    },
+    {
+      "group": "图文东侧丁字口",
+      "label": "过两个路口",
+      "trials": 4
+    },
+    {
+      "group": "图文东侧丁字口",
+      "label": "东支路右转",
+      "trials": 4
+    },
+    {
+      "group": "图文东侧丁字口",
+      "label": "东侧缺口",
+      "trials": 4
+    },
+    {
+      "group": "北商业街西侧",
+      "label": "店铺末端至引道",
+      "trials": 4
+    },
+    {
+      "group": "北商业街东侧",
+      "label": "东排巷口",
+      "trials": 4
+    },
+    {
+      "group": "北商业街南口",
+      "label": "车道中心",
+      "trials": 4
+    },
+    {
+      "group": "北商业街南口",
+      "label": "弯道西侧",
+      "trials": 4
+    },
+    {
+      "group": "北商业街南口",
+      "label": "花池东侧",
+      "trials": 4
+    },
+    {
+      "group": "北商业街南口",
+      "label": "沿西侧砖边到店前",
+      "trials": 4
+    },
+    {
+      "group": "西教学内街横道",
+      "label": "横穿标线",
+      "trials": 4
+    },
+    {
+      "group": "游泳馆附近校道",
+      "label": "沿缓坡北行",
+      "trials": 4
+    },
+    {
+      "group": "邵逸夫图书馆附近",
+      "label": "西高东低的横坡",
+      "trials": 4
+    },
+    {
+      "group": "图文西林径",
+      "label": "西南口",
+      "trials": 4
+    },
+    {
+      "group": "图文西林径",
+      "label": "东北口",
+      "trials": 4
+    },
+    {
+      "group": "图文西林径",
+      "label": "南口",
+      "trials": 4
+    },
+    {
+      "group": "tuwen-center",
+      "label": "正门到中间闸道",
+      "trials": 4
+    },
+    {
+      "group": "tuwen-center",
+      "label": "进馆直上二层",
+      "trials": 4
+    },
+    {
+      "group": "tuwen-center",
+      "label": "主梯下来到出口",
+      "trials": 4
+    },
+    {
+      "group": "teach-26-27 · 法学南门",
+      "label": "26 侧面折返坡",
+      "trials": 4
+    },
+    {
+      "group": "teach-26-27 · 经管北门",
+      "label": "27 侧面折返坡",
+      "trials": 4
+    },
+    {
+      "group": "teach-26-27 · 法学南门旧石阶",
+      "label": "法学南门 至门内",
+      "trials": 4
+    },
+    {
+      "group": "teach-26-27 · 法学南门旧石阶",
+      "label": "法学南门 左段",
+      "trials": 4
+    },
+    {
+      "group": "teach-26-27 · 法学南门旧石阶",
+      "label": "法学南门 右段",
+      "trials": 4
+    },
+    {
+      "group": "teach-26-27 · 经管北门旧石阶",
+      "label": "经管北门 至门内",
+      "trials": 4
+    },
+    {
+      "group": "teach-26-27 · 经管北门旧石阶",
+      "label": "经管北门 左段",
+      "trials": 4
+    },
+    {
+      "group": "teach-26-27 · 经管北门旧石阶",
+      "label": "经管北门 右段",
+      "trials": 4
+    },
+    {
+      "group": "teach-20-21 · 双入口",
+      "label": "北门右侧折返坡道",
+      "trials": 4
+    },
+    {
+      "group": "teach-20-21 · 双入口",
+      "label": "东角转坡",
+      "trials": 4
+    },
+    {
+      "group": "teach-20-21 · 双入口",
+      "label": "北口到过廊",
+      "trials": 4
+    },
+    {
+      "group": "teach-20-21 · 双入口",
+      "label": "广场到过廊",
+      "trials": 4
+    },
+    {
+      "group": "teach-09 · 初阳书院",
+      "label": "门前两级至展墙",
+      "trials": 4
+    },
+    {
+      "group": "teach-09 · 初阳书院",
+      "label": "东门两级至东廊",
+      "trials": 4
+    },
+    {
+      "group": "teach-09 · 初阳书院",
+      "label": "西门原石阶至西廊",
+      "trials": 4
+    },
+    {
+      "group": "teach-09 · 初阳书院",
+      "label": "校道经土肩上两级台阶至东廊",
+      "trials": 4
+    },
+    {
+      "group": "teach-01 · 原行政楼两门",
+      "label": "西南三阶",
+      "trials": 4
+    },
+    {
+      "group": "teach-01 · 原行政楼两门",
+      "label": "东山墙入口",
+      "trials": 4
+    },
+    {
+      "group": "teach-06 · 前场",
+      "label": "西坡直接到门内",
+      "trials": 4
+    },
+    {
+      "group": "teach-06 · 前场",
+      "label": "东坡直接到门内",
+      "trials": 4
+    },
+    {
+      "group": "teach-06 · 前场",
+      "label": "主路经台阶进门",
+      "trials": 4
+    },
+    {
+      "group": "teach-03-04 · 三幢转角入口",
+      "label": "南门",
+      "trials": 4
+    },
+    {
+      "group": "teach-03-04 · 三幢转角入口",
+      "label": "东门",
+      "trials": 4
+    },
+    {
+      "group": "teach-03-04 · 三幢转角入口",
+      "label": "短坡",
+      "trials": 4
+    },
+    {
+      "group": "teach-03-04 · 四幢外梯",
+      "label": "外梯上门廊",
+      "trials": 4
+    },
+    {
+      "group": "teach-12 · 两道台阶",
+      "label": "小路原入口",
+      "trials": 4
+    },
+    {
+      "group": "teach-12 · 两道台阶",
+      "label": "东侧道进东南门",
+      "trials": 4
+    },
+    {
+      "group": "teach-12 · 两道台阶",
+      "label": "南侧道绕开原坐凳",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "东端入门 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "东端入门 2",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "东端入门 3",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "旧步道到东门",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "东门槛前横走",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "1 楼东西廊 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "1 楼东西廊 2",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "1 楼东西廊 3",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "2 楼东西廊 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "2 楼东西廊 2",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "2 楼东西廊 3",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "3 楼东西廊 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "3 楼东西廊 2",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "3 楼东西廊 3",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "4 楼东西廊 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "4 楼东西廊 2",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "4 楼东西廊 3",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "西侧楼梯",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "西侧 1 楼梯口 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "西侧 2 楼梯口 -1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "西侧 2 楼梯口 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "西侧 3 楼梯口 -1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "西侧 3 楼梯口 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "西侧 4 楼梯口 -1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "中部楼梯",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "中部 1 楼梯口 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "中部 2 楼梯口 -1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "中部 2 楼梯口 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "中部 3 楼梯口 -1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "中部 3 楼梯口 1",
+      "trials": 4
+    },
+    {
+      "group": "teach-14 · 东门与双梯",
+      "label": "中部 4 楼梯口 -1",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "东门经检测通道到西门",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "加工区纵向通道",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "测功区纵向通道",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "测功台背面",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 1",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 2",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 3",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 4",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 5",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 6",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 7",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 8",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 9",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 10",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "北侧窗间 11",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "穿过检测线 1",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "穿过检测线 2",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "穿过检测线 3",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "穿过检测线 4",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "穿过检测线 5",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "穿过检测线 6",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "穿过检测线 7",
+      "trials": 4
+    },
+    {
+      "group": "汽车实验楼 · 两端出入口和一层工位",
+      "label": "穿过检测线 8",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "弧厅中门至主餐厅",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "内梯贯通三层",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂二过连廊往大活",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "弧厅左梯二十二级",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "东门经两级平台入桂一",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "木廊扶梯入桂二",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂一靠窗与两列餐桌",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂一取餐台横向",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂一后排取餐",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂一东段至内梯",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂一主厅通道",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂一门厅去内梯",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "大堂转向东门",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂二靠窗与两列餐桌",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂二取餐台横向",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂二后排取餐",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂二东段至内梯",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂二主厅通道",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂二上层内梯出入",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "左梯平台接桂二中厅",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "北侧扶梯至连廊",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂三主厅通道",
+      "trials": 4
+    },
+    {
+      "group": "canteen-guiyuan / 桂苑",
+      "label": "桂三上层内梯出入",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w0乐享校园 生活超市",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w1在等面包出炉",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w2塔可星 TACO STAR",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w3喜仕屋",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w4惠民大药房",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w5蜜雪冰城",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w6库迪咖啡 Cotti",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w7益禾堂",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w8法诺贝滋",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w9芋圆壹号",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-w / 原楼梯与二楼门面",
+      "label": "原一楼w10美优悠 美妆百货生活馆",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e2 / 原楼梯与二楼门面",
+      "label": "原一楼s0星宸超市",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e2 / 原楼梯与二楼门面",
+      "label": "原一楼s1中国移动",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e2 / 原楼梯与二楼门面",
+      "label": "原一楼s2一鸣真鲜奶吧",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e2 / 原楼梯与二楼门面",
+      "label": "原一楼s3青川漫",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e2 / 原楼梯与二楼门面",
+      "label": "原一楼s4Classic coffee",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e2 / 原楼梯与二楼门面",
+      "label": "原一楼s5果燃水果店",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e1 / 原楼梯与二楼门面",
+      "label": "原一楼e0霸王茶姬",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e1 / 原楼梯与二楼门面",
+      "label": "原一楼e1老娘舅",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e1 / 原楼梯与二楼门面",
+      "label": "原一楼e2luckin coffee 瑞幸",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e1 / 原楼梯与二楼门面",
+      "label": "原一楼e3古茗",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e1 / 原楼梯与二楼门面",
+      "label": "原一楼e4全家 FamilyMart",
+      "trials": 4
+    },
+    {
+      "group": "commercial-st-e1 / 原楼梯与二楼门面",
+      "label": "原一楼e5ICBC 中国工商银行",
+      "trials": 4
+    },
+    {
+      "group": "gate-south / 西侧人行闸道",
+      "label": "南门西侧第1道",
+      "trials": 4
+    },
+    {
+      "group": "gate-south / 西侧人行闸道",
+      "label": "南门西侧第2道",
+      "trials": 4
+    },
+    {
+      "group": "gate-south / 西侧人行闸道",
+      "label": "南门西侧第3道",
+      "trials": 4
+    },
+    {
+      "group": "gate-south / 西侧人行闸道",
+      "label": "南门西侧第4道",
+      "trials": 4
+    },
+    {
+      "group": "gate-south / 西侧人行闸道",
+      "label": "南门西侧第5道",
+      "trials": 4
+    },
+    {
+      "group": "gate-south / 西侧人行闸道",
+      "label": "闸后沿门房至中轴",
+      "trials": 4
+    }
+  ]
+}

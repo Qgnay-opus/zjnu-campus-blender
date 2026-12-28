@@ -1,0 +1,618 @@
+{
+  "paint": {
+    "campus-road__lane_marks": {
+      "before": {
+        "samples": 696,
+        "outside": 7,
+        "buried": 4,
+        "min_mm": -4.43359,
+        "max_mm": 17.64298,
+        "median_mm": 11.99754,
+        "area_m2": 40.24457,
+        "omitted_m2": 0.0
+      },
+      "after": {
+        "samples": 14040,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 2.49845,
+        "max_mm": 2.50152,
+        "median_mm": 2.50001,
+        "area_m2": 36.64325,
+        "omitted_m2": 4.06e-07
+      }
+    },
+    "campus-aerial__crossing_qiming": {
+      "before": {
+        "samples": 48,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 5.16095,
+        "max_mm": 6.81205,
+        "median_mm": 5.76955,
+        "area_m2": 8.7002,
+        "omitted_m2": 0.0
+      },
+      "after": {
+        "samples": 828,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 2.49963,
+        "max_mm": 2.50034,
+        "median_mm": 2.50004,
+        "area_m2": 8.70028,
+        "omitted_m2": 0.0
+      }
+    },
+    "street-north__carriageway": {
+      "before": {
+        "samples": 104,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 5.99998,
+        "max_mm": 5.99998,
+        "median_mm": 5.99998,
+        "area_m2": 4.3941,
+        "omitted_m2": 0.0
+      },
+      "after": {
+        "samples": 152,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 2.5,
+        "max_mm": 2.5,
+        "median_mm": 2.5,
+        "area_m2": 4.39402,
+        "omitted_m2": 0.0
+      }
+    },
+    "gate-south__进校车道_候行岛_斑马线": {
+      "before": {
+        "samples": 1248,
+        "outside": 0,
+        "buried": 22,
+        "min_mm": -2.0,
+        "max_mm": 19.09235,
+        "median_mm": 7.96639,
+        "area_m2": 110.94312,
+        "omitted_m2": 0.0
+      },
+      "after": {
+        "samples": 9440,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 2.49994,
+        "max_mm": 2.50005,
+        "median_mm": 2.5,
+        "area_m2": 110.94312,
+        "omitted_m2": 4.8e-08
+      }
+    },
+    "erhuan_lane_0": {
+      "before": {
+        "samples": 8292,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 4.55893,
+        "max_mm": 12.74388,
+        "median_mm": 9.00096,
+        "area_m2": 1590.49232,
+        "omitted_m2": 0.0
+      },
+      "after": {
+        "samples": 43064,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 2.49808,
+        "max_mm": 2.504,
+        "median_mm": 2.5,
+        "area_m2": 1590.49272,
+        "omitted_m2": 3.4e-08
+      }
+    },
+    "erhuan_lane_1": {
+      "before": {
+        "samples": 6048,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 1.11043,
+        "max_mm": 12.25664,
+        "median_mm": 8.99988,
+        "area_m2": 1644.92982,
+        "omitted_m2": 0.0
+      },
+      "after": {
+        "samples": 23244,
+        "outside": 0,
+        "buried": 0,
+        "min_mm": 2.49844,
+        "max_mm": 2.50179,
+        "median_mm": 2.5,
+        "area_m2": 1644.93016,
+        "omitted_m2": 4.6e-08
+      }
+    }
+  },
+  "links": {
+    "汽车实验楼北侧": {
+      "before": {
+        "length_m": 43.152,
+        "lines": 11,
+        "span_m": 2.448,
+        "samples": 47487,
+        "missing": 16708,
+        "centre_gaps_m": [
+          3.049,
+          4.429
+        ],
+        "max_mm": 0.5003
+      },
+      "after": {
+        "length_m": 43.152,
+        "lines": 11,
+        "span_m": 2.448,
+        "samples": 47487,
+        "missing": 0,
+        "centre_gaps_m": [],
+        "max_mm": 0.507
+      }
+    },
+    "9 幢东侧": {
+      "before": {
+        "length_m": 22.201,
+        "lines": 11,
+        "span_m": 2.43,
+        "samples": 24442,
+        "missing": 9357,
+        "centre_gaps_m": [
+          7.337
+        ],
+        "max_mm": 0.6024
+      },
+      "after": {
+        "length_m": 22.201,
+        "lines": 11,
+        "span_m": 2.43,
+        "samples": 24442,
+        "missing": 0,
+        "centre_gaps_m": [],
+        "max_mm": 0.6024
+      }
+    },
+    "9 幢门前土肩": {
+      "before": {
+        "length_m": 3.91,
+        "lines": 11,
+        "span_m": 1.53,
+        "samples": 4312,
+        "missing": 4312,
+        "centre_gaps_m": [
+          3.91
+        ],
+        "max_mm": null
+      },
+      "after": {
+        "length_m": 3.91,
+        "lines": 11,
+        "span_m": 1.53,
+        "samples": 4312,
+        "missing": 0,
+        "centre_gaps_m": [],
+        "max_mm": 0.4251
+      }
+    },
+    "图文东口横街": {
+      "before": {
+        "length_m": 17.266,
+        "lines": 11,
+        "span_m": 2.115,
+        "samples": 19008,
+        "missing": 2086,
+        "centre_gaps_m": [
+          2.02
+        ],
+        "max_mm": 0.3811
+      },
+      "after": {
+        "length_m": 17.266,
+        "lines": 11,
+        "span_m": 2.115,
+        "samples": 19008,
+        "missing": 0,
+        "centre_gaps_m": [],
+        "max_mm": 0.3811
+      }
+    },
+    "图文东口支路": {
+      "before": {
+        "length_m": 10.361,
+        "lines": 11,
+        "span_m": 2.34,
+        "samples": 11418,
+        "missing": 0,
+        "centre_gaps_m": [],
+        "max_mm": 0.0272
+      },
+      "after": {
+        "length_m": 10.361,
+        "lines": 11,
+        "span_m": 2.34,
+        "samples": 11418,
+        "missing": 0,
+        "centre_gaps_m": [],
+        "max_mm": 0.0272
+      }
+    }
+  },
+  "north": {
+    "shops_w": {
+      "before": {
+        "pairs": 1785,
+        "paving": 1709,
+        "excluded": 76,
+        "missing": 0,
+        "max_mm": 30.7866,
+        "p95_mm": 25.0,
+        "over10": 1709
+      },
+      "after": {
+        "pairs": 1785,
+        "paving": 1709,
+        "excluded": 76,
+        "missing": 0,
+        "max_mm": 2.1093,
+        "p95_mm": 1.3848,
+        "over10": 0
+      }
+    },
+    "shops_e2": {
+      "before": {
+        "pairs": 800,
+        "paving": 729,
+        "excluded": 71,
+        "missing": 0,
+        "max_mm": 30.6258,
+        "p95_mm": 25.0,
+        "over10": 729
+      },
+      "after": {
+        "pairs": 800,
+        "paving": 729,
+        "excluded": 71,
+        "missing": 0,
+        "max_mm": 3.4641,
+        "p95_mm": 1.3992,
+        "over10": 0
+      }
+    },
+    "shops_e1": {
+      "before": {
+        "pairs": 1138,
+        "paving": 1138,
+        "excluded": 0,
+        "missing": 0,
+        "max_mm": 48.0,
+        "p95_mm": 48.0,
+        "over10": 1138
+      },
+      "after": {
+        "pairs": 1138,
+        "paving": 1138,
+        "excluded": 0,
+        "missing": 0,
+        "max_mm": 2.3082,
+        "p95_mm": 1.4995,
+        "over10": 0
+      }
+    },
+    "西排店铺北端与车库入口": {
+      "before": {
+        "pairs": 418,
+        "max_mm": 48.0,
+        "over10": 377
+      },
+      "after": {
+        "pairs": 556,
+        "max_mm": 3.6374,
+        "over10": 0
+      }
+    },
+    "北街西侧保卫用房前": {
+      "before": {
+        "pairs": 228,
+        "max_mm": 23.0,
+        "over10": 228
+      },
+      "after": {
+        "pairs": 228,
+        "max_mm": 1.9684,
+        "over10": 0
+      }
+    },
+    "东排店间支路": {
+      "before": {
+        "pairs": 795,
+        "max_mm": 48.0,
+        "over10": 425
+      },
+      "after": {
+        "pairs": 887,
+        "max_mm": 4.3764,
+        "over10": 0
+      }
+    }
+  },
+  "approaches": {
+    "canteen-guiyuan__coffee_sidewalk": {
+      "before": {
+        "pairs": 660,
+        "missing": 0,
+        "max_mm": 37.0,
+        "over10": 394,
+        "position": [
+          [
+            -478.033,
+            237.667
+          ],
+          [
+            -478.033,
+            237.717
+          ]
+        ]
+      },
+      "after": {
+        "pairs": 660,
+        "missing": 0,
+        "max_mm": 2.2047,
+        "over10": 0,
+        "position": [
+          [
+            -488.983,
+            297.017
+          ],
+          [
+            -488.933,
+            297.017
+          ]
+        ]
+      }
+    },
+    "canteen-guiyuan__south_promenade": {
+      "before": {
+        "pairs": 884,
+        "missing": 0,
+        "max_mm": 40.0,
+        "over10": 544,
+        "position": [
+          [
+            -385.683,
+            242.617
+          ],
+          [
+            -385.683,
+            242.667
+          ]
+        ]
+      },
+      "after": {
+        "pairs": 884,
+        "missing": 0,
+        "max_mm": 2.1871,
+        "over10": 0,
+        "position": [
+          [
+            -387.833,
+            255.167
+          ],
+          [
+            -387.783,
+            255.167
+          ]
+        ]
+      }
+    },
+    "teach-20-21__walks": {
+      "before": {
+        "pairs": 196,
+        "missing": 0,
+        "max_mm": 34.9442,
+        "over10": 196,
+        "position": [
+          [
+            -199.983,
+            139.367
+          ],
+          [
+            -199.983,
+            139.417
+          ]
+        ]
+      },
+      "after": {
+        "pairs": 196,
+        "missing": 0,
+        "max_mm": 2.3277,
+        "over10": 0,
+        "position": [
+          [
+            -199.833,
+            139.367
+          ],
+          [
+            -199.833,
+            139.417
+          ]
+        ]
+      }
+    },
+    "teach-26-27__walks": {
+      "before": {
+        "pairs": 296,
+        "missing": 0,
+        "max_mm": 37.0002,
+        "over10": 73,
+        "position": [
+          [
+            134.817,
+            227.767
+          ],
+          [
+            134.817,
+            227.817
+          ]
+        ]
+      },
+      "after": {
+        "pairs": 296,
+        "missing": 0,
+        "max_mm": 10.165,
+        "over10": 1,
+        "position": [
+          [
+            138.917,
+            228.267
+          ],
+          [
+            138.917,
+            228.317
+          ]
+        ]
+      }
+    },
+    "gate-south__西侧出校路面": {
+      "before": {
+        "pairs": 1372,
+        "missing": 0,
+        "max_mm": 18.0,
+        "over10": 1372,
+        "position": [
+          [
+            -37.933,
+            -6.583
+          ],
+          [
+            -37.933,
+            -6.533
+          ]
+        ]
+      },
+      "after": {
+        "pairs": 1372,
+        "missing": 0,
+        "max_mm": 1.1297,
+        "over10": 0,
+        "position": [
+          [
+            -37.233,
+            -3.733
+          ],
+          [
+            -37.183,
+            -3.733
+          ]
+        ]
+      }
+    }
+  },
+  "forest": {
+    "grass": {
+      "samples": 295920,
+      "covered": 0,
+      "min_mm": 4.4406
+    },
+    "before": {
+      "samples": 45725,
+      "missing": 0,
+      "max_mm": 31.3983,
+      "median_mm": 28.0013,
+      "max_grade_pct": 4.8143,
+      "exits": {
+        "西南口": {
+          "samples": 22869,
+          "missing": 0,
+          "max_mm": 27.9977,
+          "middle_mm": 27.9873
+        },
+        "东北口": {
+          "samples": 22869,
+          "missing": 0,
+          "max_mm": 28.5488,
+          "middle_mm": 28.2186
+        },
+        "南口": {
+          "samples": 22869,
+          "missing": 0,
+          "max_mm": 28.2292,
+          "middle_mm": 28.2147
+        }
+      }
+    },
+    "after": {
+      "samples": 45725,
+      "missing": 0,
+      "max_mm": 1.1987,
+      "median_mm": 0.65,
+      "max_grade_pct": 8.6147,
+      "exits": {
+        "西南口": {
+          "samples": 22869,
+          "missing": 0,
+          "max_mm": 0.789,
+          "middle_mm": 0.7561
+        },
+        "东北口": {
+          "samples": 22869,
+          "missing": 0,
+          "max_mm": 1.2691,
+          "middle_mm": 1.2153
+        },
+        "南口": {
+          "samples": 22869,
+          "missing": 0,
+          "max_mm": 2.1544,
+          "middle_mm": 0.9087
+        }
+      }
+    }
+  },
+  "borders": {
+    "before": {
+      "crosswalk": {
+        "samples": 56,
+        "covered_by_platform": 0
+      },
+      "market_lip": {
+        "stations": 749,
+        "missing": 749,
+        "step_mm": null,
+        "rising": 0,
+        "floating": 0
+      },
+      "east_step": {
+        "stations": 65,
+        "only_grass": 65,
+        "min_rise_mm": 127.0654,
+        "max_rise_mm": 127.0939
+      }
+    },
+    "after": {
+      "crosswalk": {
+        "samples": 2244,
+        "covered_by_platform": 0
+      },
+      "market_lip": {
+        "stations": 749,
+        "missing": 0,
+        "step_mm": 2.9567,
+        "rising": 0,
+        "floating": 0
+      },
+      "east_step": {
+        "stations": 65,
+        "only_grass": 0,
+        "min_rise_mm": 117.5434,
+        "max_rise_mm": 118.0653
+      }
+    }
+  }
+}
