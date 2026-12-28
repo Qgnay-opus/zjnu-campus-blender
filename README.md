@@ -1,6 +1,6 @@
 # 漫游浙师 · 浙江师范大学校园模型
 
-**[在线浏览校园图册](https://qgnay-opus.github.io/zjnu-campus-blender/)**　·　[逐楼对照](https://qgnay-opus.github.io/zjnu-campus-blender/tour/)　·　[校道与街口](https://qgnay-opus.github.io/zjnu-campus-blender/streets/)
+**[进入校园漫游](https://qgnay-opus.github.io/zjnu-campus-blender/walk/)**　·　**[在线浏览校园图册](https://qgnay-opus.github.io/zjnu-campus-blender/)**　·　[逐楼对照](https://qgnay-opus.github.io/zjnu-campus-blender/tour/)　·　[校道与街口](https://qgnay-opus.github.io/zjnu-campus-blender/streets/)
 
 **[下载 Blender 工程（1.63 GB）](https://github.com/Qgnay-opus/zjnu-campus-blender/raw/refs/heads/main/campus_refined.blend)**　·　**[下载单文件图册（14.8 MB）](https://github.com/Qgnay-opus/zjnu-campus-blender/raw/refs/heads/main/index.html)**　·　[看 18 张精选图](images/)　·　[浏览对照页](#浏览对照页)
 
@@ -9,6 +9,14 @@
 从南门进入金华校区，沿广场向北走到图文信息中心。进馆先过闸，右前方的主楼梯通往二楼回廊，再往西可以上三楼。
 
 2026 年 12 月 28 日版接通了多栋建筑的入口、楼梯与走廊，调整了图文信息中心的门厅。校道补齐了断口，重新衔接了一些转角、坡面和沿街铺装。图中展示的是模型渲染效果，资料不足的室内布局和尺寸含有估计。
+
+## 在线漫游
+
+[从南大门出发](https://qgnay-opus.github.io/zjnu-campus-blender/walk/)，也可以直接到[图文信息中心](https://qgnay-opus.github.io/zjnu-campus-blender/walk/#library)、[正阳湖畔](https://qgnay-opus.github.io/zjnu-campus-blender/walk/#lake)或[北商业街](https://qgnay-opus.github.io/zjnu-campus-blender/walk/#market)。用支持 WebGL 2 的浏览器打开，附近的校园模型会随移动自动载入，无需安装 Blender。
+
+- 电脑用 **WASD** 行走，拖动画面环视，按 **Shift** 加速。按 **M** 选地点，按 **H** 回南门。
+- 按 **F** 切换飞行，空格上升，**Q** 下降。手机用左侧摇杆移动，在画面上滑动转向，点左上角地点名切换位置。
+- 漫游版沿用 12 月 28 日的校园模型，简化了远景、树叶、玻璃和光照。可进入已打通的室内区域。
 
 ## 校园图册
 
